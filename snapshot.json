@@ -1,30 +1,42 @@
 {
   "events": [
     {
-      "raw": "🔹 STATISTICS FOR HIGH DIMENSIONAL DATA AND COMPSTAT LAB | 09-12-2026 11:30 - 13:30 | A003 [Edificio A - Dalmine]",
-      "html_hash": "0168175e4d8813e25315b4377d3f3019"
+      "raw": "🔹 STATISTICS FOR HIGH DIMENSIONAL DATA AND COMPSTAT LAB | 14-12-2026 10:30 - 12:30 | B002 [Edificio B - Dalmine]",
+      "html_hash": "d0fde1e97ec04e32ce3dc9dd01ff34b1"
     },
     {
-      "raw": "🔹 ADVANCED DATA MANAGEMENT AND LABORATORY | 09-12-2026 16:00 - 19:00 | B-104 [Edificio B - Dalmine]",
-      "html_hash": "2fc9d1e07db7526f0ccb6701a37fd46f"
+      "raw": "🔹 LINGUAGGI FORMALI E COMPILATORI | 14-12-2026 10:30 - 13:30 | B-106 [Edificio B - Dalmine]",
+      "html_hash": "d26c16c3f9b782268d2520d0397f49ef"
     },
     {
-      "raw": "🔹 ADAPTIVE LEARNING, ESTIMATION AND SUPERVISION OF DYNAMICAL SYSTEMS | 10-12-2026 14:00 - 17:00 | B-106 [Edificio B - Dalmine]",
-      "html_hash": "212af8a447523729586223f8e57a263c"
+      "raw": "🔹 LINGUAGGI FORMALI E COMPILATORI | 14-12-2026 15:00 - 18:00 | B-102 [Edificio B - Dalmine]",
+      "html_hash": "1ad4bc03e3c91a13554a6728729853a7"
     },
     {
-      "raw": "🔹 ADAPTIVE LEARNING, ESTIMATION AND SUPERVISION OF DYNAMICAL SYSTEMS | 11-12-2026 08:30 - 10:30 | B-106 [Edificio B - Dalmine]",
-      "html_hash": "9e8dbab8ebe73e9c62708c36b9ea4000"
+      "raw": "🔹 ADVANCED DATA MANAGEMENT AND LABORATORY | 15-12-2026 08:30 - 10:30 | B-106 [Edificio B - Dalmine]",
+      "html_hash": "38634cbfd5ec82257cbdfb1642584255"
     },
     {
-      "raw": "🔹 ADVANCED DATA MANAGEMENT AND LABORATORY | 11-12-2026 10:30 - 13:30 | B-106 [Edificio B - Dalmine]",
-      "html_hash": "9d7fe4d34571376f65d3105e9aae6da9"
+      "raw": "🔹 STATISTICS FOR HIGH DIMENSIONAL DATA AND COMPSTAT LAB | 15-12-2026 10:30 - 12:30 | B-106 [Edificio B - Dalmine]",
+      "html_hash": "7ae0b8bd12666e08bb564363e1d857d9"
     },
     {
-      "raw": "🔹 LINGUAGGI FORMALI E COMPILATORI | 11-12-2026 14:30 - 17:30 | B-106 [Edificio B - Dalmine]",
-      "html_hash": "ddb07023d38cef5ae09520d104811926"
+      "raw": "🔹 ADVANCED DATA MANAGEMENT AND LABORATORY | 16-12-2026 16:00 - 19:00 | B-104 [Edificio B - Dalmine]",
+      "html_hash": "89e57c48cffbd48defc0b3bab4955185"
+    },
+    {
+      "raw": "🔹 ADAPTIVE LEARNING, ESTIMATION AND SUPERVISION OF DYNAMICAL SYSTEMS | 17-12-2026 14:30 - 17:30 | B-105 [Edificio B - Dalmine]",
+      "html_hash": "b9954fffd4ead9af01edefca52bc36f3"
+    },
+    {
+      "raw": "🔹 ADVANCED DATA MANAGEMENT AND LABORATORY | 18-12-2026 10:30 - 13:30 | B-106 [Edificio B - Dalmine]",
+      "html_hash": "d4c4c15421973724bc1e0dadcbe81c18"
+    },
+    {
+      "raw": "🔹 LINGUAGGI FORMALI E COMPILATORI | 18-12-2026 14:30 - 17:30 | A101 [Edificio A - Dalmine]",
+      "html_hash": "e8e8d6336b3392fa5ff3d8f4352bf4f4"
     }
   ],
-  "fingerprint": "846e6ae1d5d459aac2430e7855f13616f7ae6ffbd2a791174e2e546d0c7efe9b",
-  "last_updated": "2026-12-07T20:30:34.166366"
+  "fingerprint": "817d678cf274aa965bb3df301b0d0a97e4a67c8d4ac98cb660b3e48284c4856b",
+  "last_updated": "2026-12-15T03:12:47.095522"
 }
